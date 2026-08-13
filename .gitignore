@@ -73,3 +73,10 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Env (keep *.example)
+.env
+.env.development
+.env.staging
+.env.production
+!.env*.example

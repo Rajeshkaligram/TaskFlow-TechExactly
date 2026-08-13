@@ -1,0 +1,15 @@
+export const colors = {
+    primary: '#F97316',
+    secondary: '#FED7AA',
+    tertiary: '#F97316',
+    white: '#FFFFFF',
+    black: '#000000',
+    gray: '#6B7280',
+    placeholder: '#9CA3AF',
+    darkNavy: '#0F172A',
+    lightGray: '#F3F4F6',
+    red: '#ef4444',
+    green: '#22c55e',
+    lightGreen: '#DCFCE7',
+    blue: '#2563EB',
+};
